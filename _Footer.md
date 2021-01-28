@@ -19,7 +19,10 @@
 # Meeting 4
 
 **7:05 to 7:15** Discussing Software Architecture and its diagrams
+
 **7:15 to 7:25** Discussing finished issues
+
 **7:25 to 7:35** Discussing in progress issues
+
 **7:35 to 7:50** Discussing issues that haven't been started
 
