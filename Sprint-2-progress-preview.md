@@ -15,8 +15,6 @@ One action this module must accomplish is "produce product", which will use raw 
 ## Inventory
 ![cf5372f94c37fab7b610bb64d5e26542](https://user-images.githubusercontent.com/50927558/108464255-c8180e00-724d-11eb-838f-fb920a732d88.gif)
 
-***
-
 The Inventory is split into 3 tabs: **Inventory, Order, Create**.
 
 **Inventory:**
@@ -38,5 +36,44 @@ The Inventory is split into 3 tabs: **Inventory, Order, Create**.
 * Clicking the "Create / Edit" button will execute the action depending on what was entered in the form.
 
 **END: Progress as of 2/19/2021**
+
+***
+
+**BEGIN: Progress as of 2/20/2021**
+
+## Manufacturing
+
+![03ff640b07f1d7a62ec66ac0c4cfd5ab](https://user-images.githubusercontent.com/50927558/108615602-e14ac700-73d3-11eb-911b-80c2a14ddc5a.gif)
+
+The Inventory is split into 2 tabs: **Material Lists, Production**.
+
+**Material Lists:**
+* The user writes the product's name, selects whether the product is a bike or not, then selects the required components and their respective quantities.
+* Once the from fields are filled, the user can create the material list by clicking the "Create Material List" button.
+
+**Production:**
+* The user chooses a product to produce from a list of all material lists, the warehouse to store it in, and the quantity to produce.
+* Once the from fields are filled, a summary of the production request is displayed on the right, including the required components and the current inventory of components. The total value of the product is equal to 105% of the sum of the values of the components.
+* Confirming the production by clicking the "Manufacture" button will add the product to the chosen warehouse, and an email will be sent with the manufacturing details to the logged-in user.
+
+***
+
+## Sales
+
+![7dcaabb7181044ce2eaed43717df03d9](https://user-images.githubusercontent.com/50927558/108615604-e871d500-73d3-11eb-9540-3ddb470bd6c8.gif)
+
+The Inventory is split into 2 tabs: **Sell, History**.
+
+**Sell:**
+* The user chooses the recipient, the warehouse to source the product from, the product to sell, the quantity to sell, and the commission rate for the sale.
+* Once the from fields are filled, the sale invoice is generated on the right, including the total sale price. The total sale price is equal to the product's value multiplied by the commission rate.
+* Confirming the sale by clicking the "Sell" button remove the chosen product from the chosen warehouse, and an email will be sent with the sale invoice to the logged-in user. Furthermore, the "History" tab will be updated to include the sale.
+
+
+**History**
+* Displays the history of all sales performed using the ERP software.
+* Displayed by ID #, the date of the sale, the product sold, the quantity sold, the warehouse from which the product was sold, the sale total, and the recipient of the product.
+
+**END: Progress as of 2/20/2021**
 
 
