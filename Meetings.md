@@ -24,6 +24,9 @@ relational database MySQL/PostgreSQL will be easy to implement
 
 **8:35 to 8:45** Discussing and assigning tasks
 
+***
+
+
 # Meeting 3
 
 **12:30 to 1:00** Meeting starts, discussing the SAD template
@@ -31,6 +34,8 @@ relational database MySQL/PostgreSQL will be easy to implement
 **1:00 to 1:15** Splitting up the work of the SAD template
 
 **1:15 to 1:50** Ensuring the login and registration page work for Cedrik and Anthony
+
+***
 
 # Meeting 4
 
@@ -41,5 +46,8 @@ relational database MySQL/PostgreSQL will be easy to implement
 **7:25 to 7:35** Discussing in progress issues
 
 **7:35 to 7:50** Discussing issues that haven't been started
+
+***
+
 
 
