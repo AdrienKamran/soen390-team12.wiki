@@ -1,1 +1,3 @@
-Welcome to the soen390-team12 wiki!
+The Double Black Diamond ERP is designed for bicycle manufacturing companies in order to improve their efficiency and effectiveness in a multitude of ways. The system is accessible from any device that can connect to the internet.
+
+This ERP system integrates inventory tracking and delivery status, work-flow messaging, identification and removal of defective products, and the creation of parts, products, and raw materials.
