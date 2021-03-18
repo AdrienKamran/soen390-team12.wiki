@@ -75,5 +75,3 @@ The Inventory is split into 2 tabs: **Sell, History**.
 * Displayed by ID #, the date of the sale, the product sold, the quantity sold, the warehouse from which the product was sold, the sale total, and the recipient of the product.
 
 **END: Progress as of 2/20/2021**
-
-
